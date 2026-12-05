@@ -324,7 +324,25 @@ input[type=range]{accent-color:var(--green)}
 .seg button{min-height:36px}
 .drop{display:block}
 #leafPick .btn{display:flex;width:100%;margin-top:10px}
-</style>
+/* чат на телефоне и планшете */
+.chips,.chat-in{flex-shrink:0}
+.msgs{min-height:200px}
+.chat-in .inp{min-width:0}
+.chat-in .btn{flex:0 0 auto;white-space:nowrap}
+@media(max-width:900px){
+  .chat{height:min(74vh,600px);height:min(74dvh,600px)}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding:0 16px 10px}
+  .chips .chip{flex:0 0 auto;white-space:nowrap}
+  .chat-in .inp{font-size:16px}
+}
+@media(max-width:600px){
+  #chat-sec .sec-head p{display:none}
+  .chat-head small{display:none}
+}
+@media(max-width:480px){
+  .chat-in .btn{width:52px;padding:0;font-size:0;display:flex;align-items:center;justify-content:center}
+  .chat-in .btn::after{content:"➤";font-size:20px;line-height:1}
+}</style>
 </head>
 <body>
 <nav>
